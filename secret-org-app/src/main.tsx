@@ -1,5 +1,5 @@
 import React from 'react';
-import ReactDOM from 'react-dom/client';
+import ReactDOM from 'react-dom/client'; 
 import App from './App';
 import { AuthProvider } from './context/AuthContext';
 import { RecruitProvider } from './context/RecruitContext';
@@ -8,16 +8,16 @@ import { ThemeProvider, createTheme } from '@mui/material/styles';
 import CssBaseline from '@mui/material/CssBaseline';
 
 const darkTheme = createTheme({
-  palette: {
+  palette: { 
     mode: 'dark',
     primary: {
-      main: '#00e5ff',
+      main: '#00e5ff', 
       light: '#62efff',
       dark: '#00b2cc',
-      contrastText: '#000000',
+      contrastText: '#000000', 
     },
     secondary: {
-      main: '#ff3d71',
+      main: '#ff3d71', 
       light: '#ff6fa1',
       dark: '#c60055',
       contrastText: '#ffffff',
